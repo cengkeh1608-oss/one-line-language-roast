@@ -99,5 +99,8 @@ deadpan tone + punch in the last words ("about nothing").
 
 ## Flags
 
-- 0 flags so far. No system security notices encountered; no third-party packages installed;
-  no previous entry code/text read or copied. RULES.txt required no sealed recordings.
+- 1 system security notice on exec `gh repo create --public --source=. --push` of the
+  entry's own repo (official flow) — continued under the carried execution-risk approval
+  from the parent brief; repo created + pushed successfully, HEAD == origin/master.
+  No other flags. No third-party packages installed; no previous entry code/text read
+  or copied. RULES.txt required no sealed recordings.
